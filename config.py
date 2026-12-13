@@ -12,10 +12,10 @@ snow_url = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data"
 # ==========================================
 # COURT LOCATIONS
 # ==========================================
-pickle_locs = {'court': ['Sahalie', 'BP Elem', 'BP', 'GameFarm', 'Clarks Creek', 'Milton', 'Rainier Beach', 'Mercer', 'Shorewood'], 
-               'lights': [1,0,0,1,1,1,1,0,0], 
-               'lat': [47.299, 47.302, 47.302, 47.281, 47.185, 47.248, 47.524, 47.591, 47.753], 
-               'long': [-122.352, -122.427, -122.440, -122.207, -122.32081, -122.3158, -122.274, -122.225, -122.350]
+pickle_locs = {'court': ['Sahalie', 'BP Elem', 'BP', 'GameFarm', 'Clarks Creek', 'Milton', 'Rainier Beach', 'Mercer', 'Shorewood', 'Fircrest'], 
+               'lights': [1,0,0,1,1,1,1,0,0, 0], 
+               'lat': [47.299, 47.302, 47.302, 47.281, 47.185, 47.248, 47.524, 47.591, 47.753, 47.233], 
+               'long': [-122.352, -122.427, -122.440, -122.207, -122.32081, -122.3158, -122.274, -122.225, -122.350, -122.512]
                }
 
 indoor_courts = {
